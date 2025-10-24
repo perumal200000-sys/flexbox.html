@@ -1,0 +1,100 @@
+
+        header{
+            margin-top: 30px;
+            background-color: rgb(153, 150, 150);
+            border-top: 2px solid;
+            border-bottom: 2px solid;
+                        
+
+        } 
+            
+        .main a{
+            color: white;
+            text-decoration: none;
+
+        }
+
+        .main ul{
+            margin-left: 80%;
+            padding: 1rem;
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+            justify-content: space-evenly;
+        
+            
+        }
+
+        .main a:hover{
+            color: aqua;
+        }
+        .content{
+            width: 220px;
+            height: 456px;
+            background-color: rgb(95, 147, 192);
+            padding: 1rem;
+            flex-direction: row;  
+            border: 2px solid lightsalmon;                                                                                      
+        }
+
+        .side a{
+            text-decoration: none;
+            flex-direction: column;
+            padding: 1rem;
+            display: flex;
+            width: auto;
+        }
+
+        .side a:visited{
+            color: whitesmoke;
+        }
+
+        .side a:hover{
+            color: black;
+        }
+
+        .side ul{
+            list-style-type: none;
+        }
+
+ 
+
+
+        footer{
+            text-align: center;
+            justify-content: center;
+            background-color: bisque;
+            color: rgb(167, 103, 103);
+            border-top: 2px solid;
+            border-bottom: 2px solid;
+            
+        }
+        .call{
+            margin-left: 20px;
+            
+        }
+
+        .foot a{
+            width: 2opx;
+            height: 20px;
+
+        }
+        .main-div{
+            display: flex;
+            height: 100%;
+            border: 2px solid black;
+        }
+        .card{
+            width: auto;
+            height: 5px;
+            border: 2px solid black;
+            border-radius: 10%;
+            flex-direction: row;
+            text-align: center;
+            padding: 2em;
+            background-color: lightcyan;
+        }
+        .display{
+            display: flex;
+            justify-content: space-between;
+        }
